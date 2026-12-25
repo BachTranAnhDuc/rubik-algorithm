@@ -2,7 +2,7 @@ slug: aa-perm
 name: Aa-Perm
 display_name: Aa-Perm
 display_order: 1
-case_state: "UUUUUUUUDFFFFFFRFFLRFRRRRRRUDDDDDDDDBLLLLLLLLRBBBBBBBB"
+case_state: "UUUUUUUUUFFBFFFFFFLRFRRRRRRDDDDDDDDDBLLLLLLLLRBRBBBBBB"
 recognition_md: |
   Three-corner cycle clockwise (looking from U). All edges already permuted.
 tags:

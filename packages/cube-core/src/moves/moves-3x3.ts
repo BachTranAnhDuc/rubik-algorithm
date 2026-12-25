@@ -49,16 +49,16 @@ const R_CYCLES: readonly Cycle[] = [
 const L_CYCLES: readonly Cycle[] = [
   [36, 38, 44, 42],
   [37, 41, 43, 39],
-  [6, 47, 33, 15],
-  [9, 0, 53, 27],
-  [3, 50, 30, 12],
+  [6, 15, 33, 47],
+  [9, 27, 53, 0],
+  [3, 12, 30, 50],
 ]
 
 // Slice moves. M follows L direction; E follows D direction; S follows F direction.
 const M_CYCLES: readonly Cycle[] = [
-  [7, 46, 34, 16],
-  [10, 1, 52, 28],
-  [4, 49, 31, 13],
+  [7, 16, 34, 46],
+  [10, 28, 52, 1],
+  [4, 13, 31, 49],
 ]
 
 const E_CYCLES: readonly Cycle[] = [
