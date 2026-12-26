@@ -1,6 +1,8 @@
 # rubik-algorithm
 
-A fullstack platform for the speedcubing community. v1 ships the full 3x3 CFOP curriculum (cross, F2L, OLL, PLL) as a learnable, searchable, trackable algorithm corpus. The architecture extends to other puzzles and methods.
+A full-stack platform that teaches the CFOP method for the 3x3 cube.
+
+**Status:** in development. It has 9 of the 119 planned cases: three each from F2L, OLL and PLL. The plan is the full CFOP curriculum, and later other puzzles and methods.
 
 ## Stack
 
